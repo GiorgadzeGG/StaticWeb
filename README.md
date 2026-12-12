@@ -1,2 +1,9 @@
-# StaticWeb
-Static Web Created by Copilot
+# გიორგის სახელოსნო
+
+პატარა ქართულენოვანი პორტფოლიო HTML-სა და CSS-ზე.
+
+- - საიტის ლინკი: https://giorgadzegg.github.io/StaticWeb/
+- `index.html` — მთავარი გვერდი და პროექტების ჩანახატები
+- `about.html` — მოკლე გვერდი ავტორის სწავლის გზის შესახებ
+
+საიტი გამოქვეყნებულია GitHub Pages-ზე; გახსენით ზემოთ მოცემული ლინკი.
